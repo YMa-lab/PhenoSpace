@@ -1,0 +1,42 @@
+# PhenoSpace conda environment.
+#
+# Usage:
+#   conda env create -f environment.yml
+#   conda activate phenospace
+#
+# CUDA: this file pins `pytorch-cuda=12.1`. If your driver requires CUDA 11.8,
+# change the line below to `pytorch-cuda=11.8`. For a CPU-only install, delete
+# the `pytorch-cuda` line and remove the `nvidia` channel.
+#
+# Mamba is interchangeable: `mamba env create -f environment.yml`.
+
+name: phenospace
+channels:
+  - pytorch
+  - nvidia
+  - pyg
+  - conda-forge
+dependencies:
+  - python=3.11
+
+  # PyTorch + CUDA
+  - pytorch>=2.0
+  - pytorch-cuda=12.1
+
+  # PyTorch Geometric stack (handles the torch-scatter build for us)
+  - pyg
+  - pytorch-scatter
+
+  # Lightning + metrics
+  - lightning>=2.0
+  - torchmetrics>=1.0
+
+  # Single-cell / scientific Python (pulls anndata, numpy, scipy, pandas)
+  - scanpy>=1.9
+  - scikit-learn
+  - matplotlib
+  - tqdm
+
+  # Notebook deps (so `tutorial.ipynb` runs out of the box)
+  - jupyterlab
+  - ipykernel

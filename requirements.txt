@@ -1,0 +1,18 @@
+# Fallback pip install. The recommended path is the conda env:
+#     conda env create -f environment.yml
+#
+# If you must use pip and `torch-scatter` fails to build, install torch
+# first, then torch-scatter from the matching PyG wheel index, e.g.:
+#     pip install torch==2.4.0
+#     pip install torch-scatter -f https://data.pyg.org/whl/torch-2.4.0+cu121.html
+# Then install the rest with: pip install -r requirements.txt
+
+torch>=2.0
+torchmetrics>=1.0
+torch-geometric>=2.4
+torch-scatter
+lightning>=2.0
+scanpy>=1.9
+scikit-learn
+matplotlib
+tqdm
