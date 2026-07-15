@@ -2,7 +2,9 @@
 
 PHENOtype-aligned SPAtial Cellular Evidence for Spatial Transcriptomics Phenotype Prediction
 
-PhenoSpace is a graph-based multi-sample learning framework for patient-level phenotype prediction from spatially resolved transcriptomics. It employs pseudo-label-based inter-sample communication and entropy-based filtering to identify phenotype-associated spatial regions, enabling accurate phenotype prediction alongside spot-level certainty scores and patient-level embeddings for downstream biological interpretation.
+## Overview
+
+We present PhenoSpace, a graph-based multi-sample learning framework for patient-level phenotype prediction from spatially resolved transcriptomics. Using pseudo-label-based inter-sample communication and entropy-based filtering, PhenoSpace identifies phenotype-associated spatial regions while providing accurate phenotype prediction. PhenoSpace has been evaluated on a variety of spatial transcriptomics platforms and disease contexts, including 10x Visium, Xenium, and CosMx, across applications such as disease state classification, immune response state identification, and primary and metastasis classification.
 
 ## Installation
 
@@ -91,19 +93,10 @@ Each .h5ad file must contain:
 The same label space must appear across train and test folders. If you want
 a fixed label → index mapping, pass it explicitly via `class_dict=`.
 
-## Repository layout
+## Acknowledgements
 
-```
-phenospace/
-├── __init__.py        public API
-├── pipeline.py        run_phenospace(...) entry point
-├── preprocess.py      qc_filter / intersect_genes / log_normalize / build_knn_edge_index
-├── trainer.py         PhenoSpaceTrainer (single train/test run)
-├── model.py           PhenoSpaceModel (Lightning module)
-├── submodules.py      encoder blocks
-├── layers.py          GCN / MLP primitives
-├── dataset.py         AnnData -> PyG graph + DataModule
-└── utils.py           write latents / certainty back into AnnData
-tutorial.ipynb
-requirements.txt
-```
+## Citation
+
+## Tutorial
+
+For running PhenoSpace on a dataset, refer to our tutorial: `tutorial.ipynb`
