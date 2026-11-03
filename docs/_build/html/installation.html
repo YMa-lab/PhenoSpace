@@ -7,15 +7,15 @@
 
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Installation &mdash; PhenoSpace 1.0.0 documentation</title>
-      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=80d5e7a1" />
+      <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=b86133f3" />
       <link rel="stylesheet" type="text/css" href="_static/css/theme.css?v=9edc463e" />
 
   
       <script src="_static/jquery.js?v=5d32c60e"></script>
       <script src="_static/_sphinx_javascript_frameworks_compat.js?v=2cd50e6c"></script>
       <script src="_static/documentation_options.js?v=8d563738"></script>
-      <script src="_static/doctools.js?v=9bcbadda"></script>
-      <script src="_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="_static/doctools.js?v=fd6eb6e6"></script>
+      <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
       <script crossorigin="anonymous" integrity="sha256-Ae2Vz/4ePdIu6ZyI/5ZGsYnb+m0JlOmKPjt6XZ9JJkA=" src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.3.4/require.min.js"></script>
     <script src="_static/js/theme.js"></script>
     <link rel="index" title="Index" href="genindex.html" />
@@ -46,6 +46,7 @@
               <p class="caption" role="heading"><span class="caption-text">Contents:</span></p>
 <ul class="current">
 <li class="toctree-l1 current"><a class="current reference internal" href="#">Installation</a><ul>
+<li class="toctree-l2"><a class="reference internal" href="#hardware-and-system-requirements">Hardware and System Requirements</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#recommended-conda">Recommended: conda</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#fallback-pip">Fallback: pip</a></li>
 <li class="toctree-l2"><a class="reference internal" href="#input-requirements">Input requirements</a></li>
@@ -80,6 +81,19 @@
              
   <section id="installation">
 <h1>Installation<a class="headerlink" href="#installation" title="Link to this heading"></a></h1>
+<section id="hardware-and-system-requirements">
+<h2>Hardware and System Requirements<a class="headerlink" href="#hardware-and-system-requirements" title="Link to this heading"></a></h2>
+<p>PhenoSpace has been tested on <code class="docutils literal notranslate"><span class="pre">python=3.11</span></code> and the package versions listed in
+<code class="docutils literal notranslate"><span class="pre">environment.yml</span></code> / <code class="docutils literal notranslate"><span class="pre">requirements.txt</span></code>. PhenoSpace was developed on a single
+cluster node with 32 CPU cores and 100Gb of RAM.</p>
+<p>PhenoSpace is designed to work on all operating systems in principle. PhenoSpace
+has been tested on the following systems:</p>
+<ul class="simple">
+<li><p>Linux: Red Hat Enterprise Linux 9.2</p></li>
+<li><p>macOS: Sequoia 15.0.1</p></li>
+</ul>
+<p>Installation should take between 10-20 minutes on a standard desktop.</p>
+</section>
 <section id="recommended-conda">
 <h2>Recommended: conda<a class="headerlink" href="#recommended-conda" title="Link to this heading"></a></h2>
 <div class="highlight-bash notranslate"><div class="highlight"><pre><span></span>git<span class="w"> </span>clone<span class="w"> </span>&lt;repo-url&gt;<span class="w"> </span>phenospace

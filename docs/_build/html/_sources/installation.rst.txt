@@ -1,6 +1,21 @@
 Installation
 ============
 
+Hardware and System Requirements
+--------------------------------
+
+PhenoSpace has been tested on ``python=3.11`` and the package versions listed in
+``environment.yml`` / ``requirements.txt``. PhenoSpace was developed on a single
+cluster node with 32 CPU cores and 100Gb of RAM.
+
+PhenoSpace is designed to work on all operating systems in principle. PhenoSpace
+has been tested on the following systems:
+
+- Linux: Red Hat Enterprise Linux 9.2
+- macOS: Sequoia 15.0.1
+
+Installation should take between 10-20 minutes on a standard desktop.
+
 Recommended: conda
 ------------------
 
