@@ -6,7 +6,22 @@ PHENOtype-aligned SPAtial Cellular Evidence for Spatial Transcriptomics Phenotyp
 
 We present PhenoSpace, a graph-based multi-sample learning framework for patient-level phenotype prediction from spatially resolved transcriptomics. Using pseudo-label-based inter-sample communication and entropy-based filtering, PhenoSpace identifies phenotype-associated spatial regions while providing accurate phenotype prediction. PhenoSpace has been evaluated on a variety of spatial transcriptomics platforms and disease contexts, including 10x Visium, Xenium, and CosMx, across applications such as disease state classification, immune response state identification, and primary and metastasis classification.
 
+## Hardware and System Requirements
+
+PhenoSpace has been tested on `python=3.11` and the package versions listed in
+`environment.yml` / `requirements.txt`. PhenoSpace was developed on a single
+cluster node with 32 CPU cores and 100Gb of RAM.
+
+PhenoSpace is designed to work on all operating systems in principle. PhenoSpace
+has been tested on the following systems:
+
+- Linux: Red Hat Enterprise Linux 9.2
+- macOS: Sequoia 15.0.1
+
 ## Installation
+
+Installation instructions for PhenoSpace and the required environment.
+Installation should take between 10-20 minutes on a standard desktop.
 
 ### Recommended: conda
 
@@ -93,10 +108,8 @@ Each .h5ad file must contain:
 The same label space must appear across train and test folders. If you want
 a fixed label → index mapping, pass it explicitly via `class_dict=`.
 
-## Acknowledgements
-
 ## Citation
 
 ## Tutorial
 
-For running PhenoSpace on a dataset, refer to our tutorial: `tutorial.ipynb`
+For running PhenoSpace on a dataset, refer to our tutorial: https://phenospace.readthedocs.io/en/latest/tutorial.html
