@@ -108,6 +108,12 @@ Each .h5ad file must contain:
 The same label space must appear across train and test folders. If you want
 a fixed label → index mapping, pass it explicitly via `class_dict=`.
 
+## Example dataset
+
+We provide an example Alzheimer's disease (AD) spatial transcriptomics dataset
+for trying out PhenoSpace:
+https://drive.google.com/drive/folders/1_LOzpOjinUXpXikPv1N0czZLAN5MQkQ6?usp=sharing
+
 ## Citation
 
 ## Tutorial
