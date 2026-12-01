@@ -118,4 +118,4 @@ https://drive.google.com/drive/folders/1_LOzpOjinUXpXikPv1N0czZLAN5MQkQ6?usp=sha
 
 ## Tutorial
 
-For running PhenoSpace on a dataset, refer to our tutorial: https://phenospace.readthedocs.io/en/latest/tutorial.html
+For full documentation and a step-by-step tutorial on running PhenoSpace, see https://phenospace.readthedocs.io/
